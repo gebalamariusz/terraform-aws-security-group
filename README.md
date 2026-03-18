@@ -145,6 +145,17 @@ module "security_groups" {
 | security_group_names | Map of security group keys to actual names |
 | security_groups | Map of all security groups with full attributes |
 
+## Security Scanning
+
+Scan resources deployed by this module for security misconfigurations:
+
+```bash
+pip install cloud-audit
+cloud-audit scan
+```
+
+[cloud-audit](https://github.com/gebalamariusz/cloud-audit) checks your AWS account and generates copy-paste remediation for every finding.
+
 ## License
 
 MIT
